@@ -1,40 +1,32 @@
-Frontend Feature
+FRONTEND FEATURE
 
-Team Information
+Informasi Developer
 
-* Project Name: Software Development Team
-* Team: Kelompok 6
-* Project Manager (PM): Adinda Dewi Tri Sastra
-* Front-End Developer (FE): Ika Putri Nadira
+* Nama: Ika Putri Nadira
+* Posisi: Front-End Developer (FE)
+* Kelompok: 6
 
-Frontend Responsibilities
+Deskripsi Tugas
 
-Ika Putri Nadira – Front-End Developer
+Front-End Developer bertanggung jawab membuat tampilan website agar mudah digunakan dan menarik.
 
-Responsibilities:
+Tanggung Jawab
 
-1. Membuat tampilan antarmuka website.
-2. Membuat halaman utama website.
-3. Mengatur layout, warna, dan desain website.
-4. Membuat navigasi antarhalaman.
-5. Menghubungkan tampilan dengan fitur aplikasi.
-6. Memastikan website mudah digunakan.
+1. Membuat desain tampilan website.
+2. Membuat struktur halaman menggunakan HTML.
+3. Mengatur tampilan website menggunakan CSS.
+4. Menambahkan interaksi menggunakan JavaScript.
+5. Membuat navigasi antarhalaman.
+6. Memastikan tampilan website berjalan dengan baik.
 
-Development Progress
+Rencana Pengerjaan
 
-* [ ]	Membuat desain halaman website.
+* [ ]	Membuat desain halaman.
 * [ ]	Membuat struktur HTML.
-* [ ]	Membuat tampilan menggunakan CSS.
-* [ ]	Menambahkan fungsi menggunakan JavaScript.
-* [ ]	Melakukan pengujian tampilan website.
+* [ ]	Membuat tampilan CSS.
+* [ ]	Menambahkan fungsi JavaScript.
+* [ ]	Melakukan pengujian tampilan.
 
-Project Manager
+Hasil Pengerjaan
 
-Adinda Dewi Tri Sastra
-
-Responsibilities:
-
-1. Mengatur pembagian tugas anggota.
-2. Mengawasi perkembangan project.
-3. Mengatur jadwal pengerjaan.
-4. Memastikan project berjalan sesuai rencana.
+Bagian ini akan diisi dengan hasil implementasi Front-End setelah proses pengembangan selesai.
