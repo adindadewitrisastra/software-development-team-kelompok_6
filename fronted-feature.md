@@ -1,19 +1,40 @@
-Software Development Team Alpha
+Frontend Feature
 
-Nama Kelompok
+Team Information
 
-Alpha
+* Project Name: Software Development Team
+* Team: Kelompok 6
+* Project Manager (PM): Adinda Dewi Tri Sastra
+* Front-End Developer (FE): Ika Putri Nadira
 
-Anggota Kelompok
+Frontend Responsibilities
 
-1. Nama Anggota 1 – Project Manager
-2. Nama Anggota 2 – Front-End Developer
-3. Nama Anggota 3 – Back-End Developer
+Ika Putri Nadira – Front-End Developer
 
-Mata Kuliah
+Responsibilities:
 
-Software Development (TIF2001)
+1. Membuat tampilan antarmuka website.
+2. Membuat halaman utama website.
+3. Mengatur layout, warna, dan desain website.
+4. Membuat navigasi antarhalaman.
+5. Menghubungkan tampilan dengan fitur aplikasi.
+6. Memastikan website mudah digunakan.
 
-Deskripsi Repository
+Development Progress
 
-Repository ini digunakan untuk praktik kolaborasi pengembangan perangkat lunak menggunakan Git dan GitHub. Setiap anggota membuat branch sendiri, menambahkan file sesuai perannya, melakukan commit dan push, kemudian membuat Pull Request untuk ditinjau dan digabungkan ke branch main. 
+* [ ]	Membuat desain halaman website.
+* [ ]	Membuat struktur HTML.
+* [ ]	Membuat tampilan menggunakan CSS.
+* [ ]	Menambahkan fungsi menggunakan JavaScript.
+* [ ]	Melakukan pengujian tampilan website.
+
+Project Manager
+
+Adinda Dewi Tri Sastra
+
+Responsibilities:
+
+1. Mengatur pembagian tugas anggota.
+2. Mengawasi perkembangan project.
+3. Mengatur jadwal pengerjaan.
+4. Memastikan project berjalan sesuai rencana.
